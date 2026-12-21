@@ -1,0 +1,61 @@
+{
+  "adult": false,
+  "allowEmptyCatalog": true,
+  "api": 1,
+  "baseUrl": "https://example.com",
+  "capabilities": [
+    "search",
+    "comic",
+    "novel",
+    "cover",
+    "metadata",
+    "mediaAuth"
+  ],
+  "description": "连接你的 WebDAV 服务器浏览和播放视频、看漫画、读 EPUB 小说（同名 srt／ass 字幕自动加载；在模块页的「站源登录与参数」中填写服务器地址、账号和起始路径）",
+  "hosts": [
+    "*"
+  ],
+  "id": "webdav",
+  "mediaAuthPaths": [
+    "/"
+  ],
+  "name": "WebDAV",
+  "runtime": "js",
+  "settings": [
+    {
+      "default": "",
+      "description": "支持 http 与 https，可带路径前缀",
+      "id": "server",
+      "label": "服务器地址",
+      "placeholder": "https://dav.example.com:5006/dav",
+      "type": "url"
+    },
+    {
+      "default": "",
+      "id": "username",
+      "label": "用户名",
+      "type": "text"
+    },
+    {
+      "default": "",
+      "id": "password",
+      "label": "密码",
+      "type": "password"
+    },
+    {
+      "default": "/",
+      "description": "服务器上的起始目录，例如 /影视；根目录填 /",
+      "id": "startPath",
+      "label": "起始路径",
+      "placeholder": "/",
+      "type": "path"
+    },
+    {
+      "default": true,
+      "id": "showCovers",
+      "label": "显示封面",
+      "type": "toggle"
+    }
+  ],
+  "version": "1.0.437"
+}
